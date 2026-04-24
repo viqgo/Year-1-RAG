@@ -1,0 +1,6 @@
+.DS_Store
+.env
+.streamlit/secrets.toml
+__pycache__/
+.pytest_cache/
+data/usage.sqlite3

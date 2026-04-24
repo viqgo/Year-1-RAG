@@ -1,0 +1,1 @@
+"""School notes RAG app."""
